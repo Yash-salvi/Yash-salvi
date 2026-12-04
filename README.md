@@ -166,6 +166,7 @@ Full-stack real estate platform with **Buyer, Agent and Admin** roles, property 
 E-commerce platform with **Admin, Seller and Buyer** roles, product management, search/filtering, authentication and Razorpay payment integration.
 
 **Tech:** `Java` `Spring Boot` `Spring Security` `JPA` `React.js` `MySQL` `Razorpay`
+
 🔗 **[View Live →](https://e-commerce-project-full-stack.vercel.app/)**
 🔗 **[View Repository →](https://github.com/Yash-salvi/E_CommerceProject_FullStack)**
 
